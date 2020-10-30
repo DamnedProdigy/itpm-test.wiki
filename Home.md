@@ -1,4 +1,4 @@
-# Welcome to the itpm-test wiki. Here are some useful repos for myself (a couple I actually keep an eye on): 
+# Welcome to the itpm-test wiki. Here is just another repo I have lying around from a year or so back: 
 
 1. https://github.com/DamnedProdigy/LabSev
 
